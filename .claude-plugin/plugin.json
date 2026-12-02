@@ -1,0 +1,10 @@
+{
+  "name": "creator-to-skill",
+  "version": "0.1.0",
+  "description": "Turn creator media and transcripts into evidence-backed Agent Skills.",
+  "repository": "https://github.com/seifsg/creator-to-skill",
+  "author": {
+    "name": "seifsg",
+    "url": "https://github.com/seifsg"
+  }
+}

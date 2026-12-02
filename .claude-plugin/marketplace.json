@@ -1,0 +1,15 @@
+{
+  "name": "creator-to-skill",
+  "owner": {
+    "name": "seifsg",
+    "url": "https://github.com/seifsg"
+  },
+  "plugins": [
+    {
+      "name": "creator-to-skill",
+      "source": "./",
+      "description": "Turn creator media and transcripts into evidence-backed Agent Skills."
+    }
+  ],
+  "description": "Turn creator media and transcripts into evidence-backed Agent Skills."
+}
