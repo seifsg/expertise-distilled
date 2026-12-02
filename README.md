@@ -1,16 +1,16 @@
-# Creator to Skill
+# Expertise Distilled
 
-Turn a creator's reels, playlist, recordings, or transcripts into an agent skill you can use again. The skill inventories the source, builds timestamped transcripts where the inputs allow, and turns the evidence into guidance for new cases.
+Make an expert's know-how yours. Give Expertise Distilled a channel, playlist, recordings, or transcripts. It inventories the source, prepares timestamped transcripts where possible, and turns the expert's methods into a reusable agent skill for new cases.
 
 ## Install
 
 Run this from your project with Node.js available.
 
 ```sh
-npx skills add seifsg/creator-to-skill --skill creator-to-skill
+npx skills add seifsg/expertise-distilled --skill expertise-distilled
 ```
 
-Use `-a codex` or `-a claude-code` to select an agent explicitly. Add `-g` for a user-wide install. For a manual install, copy the whole [skill folder](skills/creator-to-skill) into your agent's skills directory so the linked references come with it. An agent without a skill loader can read [SKILL.md](skills/creator-to-skill/SKILL.md) and follow its linked references.
+Use `-a codex` or `-a claude-code` to select an agent explicitly. Add `-g` for a user-wide install. For a manual install, copy the whole [skill folder](skills/expertise-distilled) into your agent's skills directory so the linked references come with it. An agent without a skill loader can read [SKILL.md](skills/expertise-distilled/SKILL.md) and follow its linked references.
 
 <details>
 <summary>Claude Code marketplace</summary>
@@ -18,11 +18,11 @@ Use `-a codex` or `-a claude-code` to select an agent explicitly. Add `-g` for a
 Run these as separate commands in Claude Code.
 
 ```text
-/plugin marketplace add seifsg/creator-to-skill
-/plugin install creator-to-skill@creator-to-skill
+/plugin marketplace add seifsg/expertise-distilled
+/plugin install expertise-distilled@expertise-distilled
 ```
 
-Invoke the marketplace version with `/creator-to-skill:creator-to-skill`.
+Invoke the marketplace version with `/expertise-distilled:expertise-distilled`.
 
 </details>
 
@@ -31,12 +31,12 @@ Invoke the marketplace version with `/creator-to-skill:creator-to-skill`.
 Replace the example URL with your own source.
 
 ```text
-Use creator-to-skill on https://example.com/creator/playlist.
+Use expertise-distilled on https://example.com/creator/playlist.
 Build a skill for planning and running better usability interviews.
 Dependency setup: ask.
 ```
 
-Use `$creator-to-skill` in Codex or `/creator-to-skill` for a standalone skill install in Claude Code. A local folder of audio, captions, or transcripts also works. Give the agent the source, what the new skill should help with, and any scope limits.
+Use `$expertise-distilled` in Codex or `/expertise-distilled` for a standalone skill install in Claude Code. A local folder of audio, captions, or transcripts also works. Give the agent the source, what the new skill should help with, and any scope limits.
 
 ## What you get
 

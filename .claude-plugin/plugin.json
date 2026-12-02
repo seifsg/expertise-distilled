@@ -1,10 +1,11 @@
 {
-  "name": "creator-to-skill",
+  "name": "expertise-distilled",
   "version": "0.1.0",
-  "description": "Turn creator media and transcripts into evidence-backed Agent Skills.",
-  "repository": "https://github.com/seifsg/creator-to-skill",
+  "description": "Turn expert channels, videos, and transcripts into reusable agent skills.",
+  "repository": "https://github.com/seifsg/expertise-distilled",
   "author": {
     "name": "seifsg",
     "url": "https://github.com/seifsg"
-  }
+  },
+  "displayName": "Expertise Distilled"
 }

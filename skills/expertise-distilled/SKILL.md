@@ -1,9 +1,9 @@
 ---
-name: creator-to-skill
-description: Turn a creator's video collection, playlist, local recordings, captions, or transcripts into a reusable Agent Skill grounded in the source material. Use when the user wants to capture and apply the creator's practical lessons to new cases.
+name: expertise-distilled
+description: Turn an expert's channel, videos, playlists, recordings, captions, or transcripts into a reusable Agent Skill grounded in the source. Use when the user wants to capture and apply an expert's practical methods to new cases.
 ---
 
-# Creator to Skill
+# Expertise Distilled
 
 Turn a supplied collection into a reusable skill that helps someone make decisions or perform a task. Carry the work through evidence collection, skill creation, and verification using the host's available tools.
 
