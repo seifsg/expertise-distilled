@@ -4,13 +4,13 @@ Turn a creator's reels, playlist, recordings, or transcripts into an agent skill
 
 ## Install
 
-Run this from your project with Node.js available. The installer lets you choose your agent.
+Run this from your project with Node.js available.
 
 ```sh
 npx skills add seifsg/creator-to-skill --skill creator-to-skill
 ```
 
-Use `-g` for a user-wide install. For a manual install, copy the whole [skill folder](skills/creator-to-skill) into your agent's skills directory so the linked references come with it.
+Use `-a codex` or `-a claude-code` to select an agent explicitly. Add `-g` for a user-wide install. For a manual install, copy the whole [skill folder](skills/creator-to-skill) into your agent's skills directory so the linked references come with it. An agent without a skill loader can read [SKILL.md](skills/creator-to-skill/SKILL.md) and follow its linked references.
 
 <details>
 <summary>Claude Code marketplace</summary>
@@ -27,6 +27,8 @@ Invoke the marketplace version with `/creator-to-skill:creator-to-skill`.
 </details>
 
 ## Use
+
+Replace the example URL with your own source.
 
 ```text
 Use creator-to-skill on https://example.com/creator/playlist.
